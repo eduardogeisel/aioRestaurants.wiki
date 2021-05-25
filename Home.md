@@ -6,3 +6,5 @@ What motivates us to develop this software is to get our hands into something th
 
 We will try to make it as complete as possible, but each business can require something unique or different, making it always possible to develop new features in the future.
 
+![aioRestaurants logo](https://github.com/eduardogeisel/aioRestaurants/blob/7be8a8fd369f4999c5d3e6262ea497ca1edc5f90/Mobile/app/src/main/res/drawable/aiologo.jpg)
+
